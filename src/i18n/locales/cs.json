@@ -1,0 +1,28 @@
+{
+  "login": {
+    "title": "Vítejte",
+    "subtitle": "Přihlaste se ke svému účtu",
+    "username": "Uživatelské jméno nebo e-mail",
+    "usernamePlaceholder": "Zadejte uživatelské jméno",
+    "password": "Heslo",
+    "passwordPlaceholder": "Zadejte heslo",
+    "forgotPassword": "Zapomněli jste heslo?",
+    "submit": "Přihlásit se",
+    "continueWith": "Nebo pokračujte přes",
+    "noAccount": "Nemáte účet?",
+    "register": "Zaregistrujte se",
+    "showPassword": "Zobrazit heslo",
+    "hidePassword": "Skrýt heslo"
+  },
+  "language": {
+    "label": "Jazyk",
+    "es": "Español",
+    "en": "English",
+    "cs": "Čeština"
+  },
+  "social": {
+    "github": "Pokračovat přes GitHub",
+    "google": "Pokračovat přes Google",
+    "facebook": "Pokračovat přes Facebook"
+  }
+}

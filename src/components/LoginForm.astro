@@ -1,0 +1,93 @@
+---
+interface Props {
+  t: (key: string) => string;
+  locale: 'es' | 'en' | 'cs';
+}
+
+const { t, locale } = Astro.props;
+---
+
+<section class="w-full max-w-md rounded-2xl bg-white p-6 shadow-lg sm:p-8">
+  <div class="mb-8 text-center">
+    <h1 class="text-2xl font-bold tracking-tight">
+      {t('login.title')}
+    </h1>
+    <p class="mt-2 text-sm text-slate-600">
+      {t('login.subtitle')}
+    </p>
+  </div>
+
+  <!-- Interfaz solamente: aún no autentica al usuario. -->
+  <form action={`/${locale}/login/`} method="post" class="space-y-5">
+    <div>
+      <label for="username" class="mb-1 block text-sm font-medium">
+        {t('login.username')}
+      </label>
+      <input
+        id="username"
+        name="username"
+        type="text"
+        autocomplete="username"
+        required
+        class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-100"
+        placeholder={t('login.usernamePlaceholder')}
+      />
+    </div>
+
+    <div>
+      <div class="mb-1 flex items-center justify-between gap-3">
+        <label for="password" class="block text-sm font-medium">
+          {t('login.password')}
+        </label>
+        <a
+          href={`/${locale}/forgot-password/`}
+          class="text-sm text-indigo-700 hover:underline"
+        >
+          {t('login.forgotPassword')}
+        </a>
+      </div>
+
+      <input
+        id="password"
+        name="password"
+        type="password"
+        autocomplete="current-password"
+        required
+        class="w-full rounded-lg border border-slate-300 px-3 py-2.5 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-100"
+        placeholder={t('login.passwordPlaceholder')}
+      />
+    </div>
+
+    <button
+      type="submit"
+      class="w-full rounded-lg bg-indigo-700 px-4 py-3 font-semibold text-white hover:bg-indigo-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2"
+    >
+      {t('login.submit')}
+    </button>
+  </form>
+
+  <div class="my-6 flex items-center gap-3 text-xs text-slate-500">
+    <span class="h-px flex-1 bg-slate-200"></span>
+    <span>{t('login.continueWith')}</span>
+    <span class="h-px flex-1 bg-slate-200"></span>
+  </div>
+
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+    <button type="button" disabled class="rounded-lg border border-slate-300 px-3 py-2 text-sm opacity-60">
+      GitHub
+    </button>
+    <button type="button" disabled class="rounded-lg border border-slate-300 px-3 py-2 text-sm opacity-60">
+      Google
+    </button>
+    <button type="button" disabled class="rounded-lg border border-slate-300 px-3 py-2 text-sm opacity-60">
+      Facebook
+    </button>
+  </div>
+
+  <p class="mt-6 text-center text-sm text-slate-600">
+    {t('login.noAccount')}
+    <a href={`/${locale}/register/`} class="font-medium text-indigo-700 hover:underline">
+      {t('login.register')}
+    </a>
+  </p>
+</section>

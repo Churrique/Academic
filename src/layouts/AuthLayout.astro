@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+import LanguageSelector from '../components/LanguageSelector.astro';
+
+interface Props {
+  title: string;
+  locale: 'es' | 'en' | 'cs';
+}
+
+const { title, locale } = Astro.props;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="color-scheme" content="light" />
+    <title>{title}</title>
+  </head>
+
+  <body class="min-h-screen bg-slate-100 text-slate-900">
+    <header class="flex justify-end p-4 sm:p-6">
+      <LanguageSelector locale={locale} />
+    </header>
+
+    <main class="flex min-h-[75vh] items-center justify-center px-4 pb-12">
+      <slot />
+    </main>
+  </body>
+</html>

@@ -1,3 +1,4 @@
 {
-  "editor.cursorStyle": "block"
+  "editor.cursorStyle": "block",
+  "terminal.integrated.automationProfile.linux": {}
 }

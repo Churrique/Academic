@@ -1,0 +1,56 @@
+---
+interface Props {
+  locale: 'es' | 'en' | 'cs';
+}
+
+const { locale } = Astro.props;
+
+const languages = [
+  { code: 'es', label: 'Español' },
+  { code: 'en', label: 'English' },
+  { code: 'cs', label: 'Čeština' },
+] as const;
+---
+
+<label class="flex items-center gap-2 text-sm">
+  <span class="sr-only">Idioma / Language / Jazyk</span>
+  <select
+    id="language"
+    name="language"
+    class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-800"
+    data-current-locale={locale}
+  >
+    {languages.map((language) => (
+      <option
+        value={language.code}
+        selected={language.code === locale}
+      >
+        {language.label}
+      </option>
+    ))}
+  </select>
+</label>
+
+<script>
+  const selector = document.querySelector<HTMLSelectElement>(
+    '#language',
+  );
+
+  selector?.addEventListener('change', () => {
+    const locale = selector.value;
+    const path = window.location.pathname;
+
+    // Sustituye el prefijo de idioma existente por el nuevo.
+    const localizedPath = path.replace(
+      /^\/(es|en|cs)(?=\/|$)/,
+      `/${locale}`,
+    );
+
+    // Si la página actual no tiene prefijo de idioma, abre el login.
+    const destination = /^\/(es|en|cs)(\/|$)/.test(path)
+      ? localizedPath
+      : `/${locale}/login/`;
+
+    window.location.assign(destination);
+  });
+</script>

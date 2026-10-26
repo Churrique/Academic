@@ -1,0 +1,11 @@
+---
+import AuthLayout from '../../../layouts/AuthLayout.astro';
+import LoginForm from '../../../components/LoginForm.astro';
+import { getT } from '../../../i18n';
+
+const t = await getT('cs');
+---
+
+<AuthLayout title={t('login.title')} locale="cs">
+  <LoginForm t={t} locale="cs" />
+</AuthLayout>

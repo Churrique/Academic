@@ -1,0 +1,28 @@
+{
+  "login": {
+    "title": "Bienvenido",
+    "subtitle": "Inicia sesión en tu cuenta",
+    "username": "Usuario o correo electrónico",
+    "usernamePlaceholder": "Introduce tu usuario",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Introduce tu contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "submit": "Iniciar sesión",
+    "continueWith": "O continúa con",
+    "noAccount": "¿No tienes una cuenta?",
+    "register": "Regístrate",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña"
+  },
+  "language": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English",
+    "cs": "Čeština"
+  },
+  "social": {
+    "github": "Continuar con GitHub",
+    "google": "Continuar con Google",
+    "facebook": "Continuar con Facebook"
+  }
+}

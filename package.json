@@ -21,6 +21,7 @@
   },
   "type": "module",
   "dependencies": {
+    "@astrojs/node": "^11.1.9",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.4.0",
     "drizzle-orm": "^0.45.4",
@@ -35,7 +36,7 @@
   "engines": {
     "runtime": {
       "name": "node",
-      "version": "26.12.0",
+      "version": "26.12.1",
       "onFail": "download"
     }
   }
