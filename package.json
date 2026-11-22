@@ -1,16 +1,17 @@
 {
   "name": "Academic",
   "version": "1.0.0",
-  "description": "Sistema para el Registro y Control del Record Académico.",
+  "description": "Sistema para el Registro y Control del Record Académico de un Alumno Cursante en una Institución.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "astro dev",
-    "buil": "astro check && astro buil",
-    "preview": "astro preview"
+    "dev": "astro dev --host 0.0.0.0",
+    "buil": "astro build",
+    "check": "astro check && astro build",
+    "preview": "astro preview --host 0.0.0.0"
   },
   "keywords": [],
-  "author": "",
+  "author": "Jesús Acosta (TSU. en Informática).",
   "license": "ISC",
   "devEngines": {
     "packageManager": {
