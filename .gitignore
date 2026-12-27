@@ -52,6 +52,8 @@ Other Documents/*
 DBeaver-IDE/*
 
 .megaignore
+.debris/*
+lock*
 
 node_modules/*
 
