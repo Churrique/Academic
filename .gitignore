@@ -54,6 +54,8 @@ DBeaver-IDE/*
 .megaignore
 .debris/*
 lock*
+.lock
+lock/*
 
 node_modules/*
 
