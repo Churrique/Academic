@@ -61,6 +61,8 @@ node_modules/*
 
 .ini_setup/*
 
-!.gitignore
-
 dist/*
+
+.opencode/*
+
+!.gitignore
